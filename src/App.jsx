@@ -2,10 +2,14 @@ import Scene from "./canvas/Scene";
 
 function App() {
   return (
-    <div style={{width: '100vw', height:'100vh'}}>
-      <Scene />
-    </div>
-  );
+    <>
+      <div style={{ height: '300vh' }} />
+      <div style={{ position: 'fixed', inset: 0 }}>
+        <Scene />
+      </div>
+    </>
+  )
 }
+
 
 export default App;
